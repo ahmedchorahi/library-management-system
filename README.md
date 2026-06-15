@@ -201,8 +201,8 @@ This project is licensed under the **MIT License** - see [LICENSE](LICENSE) file
 
 ## Author 👨‍💻
 
-**Muhammad Hassan**  
-Data Structures & Algorithms - Term Project  
+**Muhammad Ahmed Chorahi**  
+Data Structures & Algorithms  
 June 2026
 
 ## Contributing 🤝
