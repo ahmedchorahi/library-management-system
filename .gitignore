@@ -1,0 +1,46 @@
+# Compiled Object files
+*.o
+*.obj
+*.out
+
+# Compiled executables
+*.exe
+*.app
+*.dll
+*.so
+*.dylib
+
+# Compiler outputs
+*.gch
+*.pch
+*.asm
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.iml
+
+# Build directories
+build/
+Debug/
+Release/
+bin/
+obj/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Batch files (optional - remove if you want to keep compile scripts)
+*.bat
+
+# Other files
+.git/
+node_modules/
+package-lock.json
